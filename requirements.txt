@@ -4,15 +4,13 @@
 #
 #    pip-compile
 #
-attrs==21.2.0
-    # via pytest
 bleach==6.4.0
     # via readme-renderer
 click==8.0.1
     # via pip-tools
 coverage[toml]==5.5
     # via pytest-cov
-docutils==0.17.1
+docutils==0.23.1
     # via
     #   readme-renderer
     #   restview
@@ -27,9 +25,7 @@ mypy==0.812
 mypy-extensions==0.4.3
     # via mypy
 packaging==26.2
-    # via
-    #   bleach
-    #   pytest
+    # via pytest
 pep517==0.10.0
     # via pip-tools
 pip-tools==6.1.0
